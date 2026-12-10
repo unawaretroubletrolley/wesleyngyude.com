@@ -85,19 +85,32 @@
   .nav-menu a b { color: var(--gold); font-weight: 400; margin-right: .35rem; }
 
   /* ---------- hero ---------- */
-  .hero { min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 6rem 1.5rem 7rem; position: relative; overflow: hidden; }
-  .hero .over { font: .78rem var(--mono); color: var(--muted); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 1.4rem; }
+  .hero { min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 6.5rem 1.5rem 8rem; position: relative; overflow: hidden; }
+  .hero-grid { width: 100%; max-width: var(--wide); display: grid; grid-template-columns: 1.1fr .9fr; gap: 3rem; align-items: center; }
+  .hero .over { font: .78rem var(--mono); color: var(--muted); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 1.2rem; }
   .hero .over i { font-style: normal; color: var(--green); white-space: nowrap; }
-  .hero h1 { font-size: clamp(2.6rem, 7vw, 4.4rem); font-weight: 300; line-height: 1.05; letter-spacing: -.01em; }
+  .hero h1 { font-size: clamp(3rem, 8vw, 5.6rem); font-weight: 300; line-height: 1; letter-spacing: -.02em; }
   .hero h1 em { font-style: italic; color: var(--green); }
-  .hero .tagline { color: var(--muted); font-size: 1.2rem; margin-top: 1.2rem; max-width: 34rem; font-style: italic; }
-  .hero-ctas { display: flex; gap: 1.4rem; align-items: center; margin-top: 2.4rem; flex-wrap: wrap; justify-content: center; }
-  .btn { display: inline-block; border: 1px solid var(--ink); border-radius: 4px; padding: .55rem 1.4rem; font: 500 .82rem var(--mono); letter-spacing: .06em; transition: background .2s, color .2s; }
+  .hero .welcome { font: .8rem var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--gold); margin-top: 1.1rem; }
+  .hero .tagline { color: var(--muted); font-size: 1.2rem; margin-top: .6rem; max-width: 30rem; font-style: italic; }
+  .hero-ctas { display: flex; gap: .8rem 1.2rem; align-items: center; margin-top: 2rem; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; gap: .5rem; border: 1px solid var(--ink); border-radius: 4px; padding: .55rem 1.3rem; font: 500 .82rem var(--mono); letter-spacing: .06em; transition: background .2s, color .2s; }
+  .btn svg { width: 14px; height: 14px; fill: currentColor; }
   .btn:hover { background: var(--ink); color: var(--paper); }
   .btn.solid { background: var(--ink); color: var(--paper); }
   .btn.solid:hover { background: var(--green); border-color: var(--green); }
   .text-link { color: var(--muted); font: .82rem var(--mono); letter-spacing: .04em; transition: color .2s; }
   .text-link:hover { color: var(--green); }
+
+  /* pinned photos */
+  .photos { position: relative; height: clamp(380px, 46vw, 520px); }
+  .photo { position: absolute; margin: 0; background: var(--paper-hi); border: 1px solid var(--ink); padding: 8px 8px 0; box-shadow: 0 14px 30px rgba(27,42,65,.14); transition: transform .35s ease; }
+  .photo img { display: block; width: 100%; height: auto; aspect-ratio: 5 / 6; object-fit: cover; background: var(--border); }
+  .photo figcaption { font: .68rem var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); text-align: center; padding: .55rem 0 .6rem; }
+  .photo::before { content: ""; position: absolute; top: -11px; left: 50%; width: 74px; height: 22px; margin-left: -37px; background: rgba(184,137,59,.35); transform: rotate(-3deg); }
+  .photo.campus { width: 62%; right: 0; top: 0; transform: rotate(2.5deg); }
+  .photo.head { width: 50%; left: 2%; bottom: 0; transform: rotate(-4deg); z-index: 2; }
+  .photo:hover { transform: rotate(0) scale(1.02); z-index: 3; }
 
   /* faint chart drawing itself behind the hero */
   .chart { position: absolute; left: 0; right: 0; bottom: 4.5rem; width: 100%; height: 34vh; pointer-events: none; z-index: -1; }
@@ -137,6 +150,9 @@
   .stat .k { font: .68rem var(--mono); color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
   .stat .v { font-size: 1.35rem; margin-top: .15rem; }
   .stat .v small { font-size: .8rem; color: var(--muted); }
+  .strengths { display: flex; flex-wrap: wrap; gap: .4rem; margin: .2rem 0 1.6rem; }
+  .strengths span { font: .72rem var(--mono); letter-spacing: .05em; border: 1px solid var(--green); color: var(--green); border-radius: 2px; padding: .2rem .55rem; }
+  .about .funfact { font-size: 1.05rem; color: var(--muted); font-style: italic; border-left: 2px solid var(--gold); padding-left: 1rem; }
 
   /* filter chips */
   .chips { display: flex; gap: 0; border: 1px solid var(--ink); border-radius: 4px; overflow: hidden; }
@@ -207,6 +223,13 @@
   .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
   .js .reveal.in { opacity: 1; transform: none; }
 
+  @media (max-width: 860px) {
+    .hero { padding-top: 5.5rem; }
+    .hero-grid { grid-template-columns: 1fr; gap: 2.5rem; text-align: center; }
+    .hero .tagline { margin-left: auto; margin-right: auto; }
+    .hero-ctas { justify-content: center; }
+    .photos { height: 420px; max-width: 420px; width: 100%; margin: 0 auto; }
+  }
   @media (max-width: 640px) {
     .nav-menu { flex-direction: column; }
     .nav-menu a + a { border-left: 0; border-top: 1px solid var(--border); }
@@ -247,12 +270,22 @@
 
   <!-- ============ HERO ============ -->
   <header class="hero">
-    <p class="over">wesley ng yu de · <i>singapore → st. louis</i></p>
-    <h1>welcome to<br />wesley's <em>ledger</em></h1>
-    <p class="tagline">keeping notes where finance, data, and decision-making meet</p>
-    <div class="hero-ctas">
-      <a class="btn solid" href="#work">VIEW EXPERIENCE</a>
-      <a class="text-link" href="#writing">read my writing →</a>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="over">washu olin · class of 2030 · <i>singapore → st. louis</i></p>
+        <h1>Wesley <em>Ng</em></h1>
+        <p class="welcome">welcome to my career portfolio</p>
+        <p class="tagline">keeping notes where finance, data, and decision-making meet.</p>
+        <div class="hero-ctas">
+          <a class="btn solid" href="Wesley_Resume_final.pdf" target="_blank" rel="noopener">RESUME</a>
+          <a class="btn" href="https://www.linkedin.com/in/wesleyngyd/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LINKEDIN</a>
+          <a class="text-link" href="#about">about me →</a>
+        </div>
+      </div>
+      <div class="photos">
+        <figure class="photo campus"><img src="https://static.wixstatic.com/media/d94e05_a2a4b5f06ab0468c9136e92ab55eac26~mv2.png/v1/fill/w_800,h_960,al_c,q_85,enc_auto/washu.png" alt="WashU banner in front of a campus building in the snow" width="800" height="960" /><figcaption>washu · st. louis</figcaption></figure>
+        <figure class="photo head"><img src="https://static.wixstatic.com/media/d94e05_799a9027cf944501959a7e10d118258a~mv2.jpg/v1/fill/w_600,h_720,fp_0.47_0.42,q_85,enc_auto/wesley.jpg" alt="Wesley Ng in a navy suit, smiling" width="600" height="720" /><figcaption>hi, i'm wesley</figcaption></figure>
+      </div>
     </div>
 
     <svg class="chart" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true">
@@ -278,9 +311,13 @@
       <div class="sec-head" style="margin-bottom:1.6rem">
         <div><p class="eyebrow"><b>01</b>about</p><h2>hi, i'm wesley</h2></div>
       </div>
-      <p>i'm a freshman at <span class="hl">Washington University in St. Louis</span> (Olin Business School), studying Finance and Financial Engineering. i'm drawn to problems that sit at the intersection of data and decision-making — the kind where a sharper question leads to a better answer.</p>
-      <p>before St. Louis, i was in Singapore: leading an air defence team as a lieutenant during national service, interning across HR and e-commerce at Reckitt, founding a non-profit, and teaching H2 Economics on the side.</p>
-      <p>i'm always looking to connect with people building interesting things.</p>
+      <p>i'm from Singapore and a freshman at the <span class="hl">Olin Business School at Washington University in St. Louis</span>, currently interested in a double major in Finance and Financial Engineering.</p>
+      <p>what drives me is to constantly get better. whether it's a skill or an activity, i'm always looking for the next thing to learn and the next bar to clear.</p>
+      <div class="strengths" aria-label="CliftonStrengths top 5"><span>ACHIEVER</span><span>COMPETITION</span><span>ARRANGER</span><span>POSITIVITY</span><span>EMPATHY</span></div>
+      <p>my CliftonStrengths reflect that mindset. as an <span class="hl">Achiever</span>, i'm at my best when i'm making progress, and <span class="hl">Competition</span> pushes me to measure that progress against the best — that drive carried me to first runner-up in the FedEx JA International Trade Challenge, against 60 finalists from 14 countries. <span class="hl">Arranger</span> helps me handle complexity, which let me move between HR restructuring and e-commerce work during my internship at Reckitt.</p>
+      <p><span class="hl">Positivity</span> and <span class="hl">Empathy</span> shape how i show up for others. i founded Cake From The Hearts, a non-profit that has delivered birthday celebrations to over 120 low-income children across Singapore and Japan.</p>
+      <p>at WashU, i'm involved in Consult Your Community, the WashU Student Investment Fund, the WashU Journal of Economics, and Eta Omega Chi. outside of class, i love playing poker, hitting the gym, and throwing baseballs.</p>
+      <p class="funfact">fun fact: i got so into the ukulele because i wanted to be just like Israel Kamakawiwoʻole.</p>
       <div class="stats">
         <div class="stat"><div class="k">school</div><div class="v">WashU Olin <small>'30</small></div></div>
         <div class="stat"><div class="k">focus</div><div class="v">RX · LevFin</div></div>
@@ -384,6 +421,14 @@
         <h3>The Evolution of Ketchikan, AK: A Century of Reinvention</h3>
         <p class="sum">how a small Alaskan town remade itself over a hundred years — from salmon capital, to timber town, to cruise-ship destination.</p>
         <span class="go">VIEW THE STORY MAP ↗</span>
+      </a>
+
+      <a class="post reveal" href="writing/why-accounting-matters/">
+        <div class="meta"><span class="src">Field Spotlight</span><span>·</span><span>accounting</span><span>·</span><span>4 min read</span></div>
+        <h3>Why Accounting Matters More in the Age of AI</h3>
+        <blockquote>"AI is making trained judgement more valuable."</blockquote>
+        <p class="sum">accounting is the system that tells a company whether it's healthy — and handing the books to AI without oversight makes trained accountants more important, not less.</p>
+        <span class="go">READ THE ARTICLE →</span>
       </a>
 
       <a class="post reveal" href="writing/missouri-sports-betting/">
