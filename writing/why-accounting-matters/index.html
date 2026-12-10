@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Why Accounting Matters More in the Age of AI — wesley's ledger</title>
+<meta name="description" content="Accounting is the system that tells a company whether it is healthy. As AI takes over bookkeeping, trained judgement matters more, not less." />
+<meta property="og:title" content="Why Accounting Matters More in the Age of AI" />
+<meta property="og:description" content="Accounting is the system that tells a company whether it is healthy. As AI takes over bookkeeping, trained judgement matters more, not less." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231b2a41'/><text x='50' y='70' font-size='60' text-anchor='middle' font-family='Georgia,serif' fill='%23f3f1e8'>w</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --paper: #f3f1e8; --paper-hi: #f9f8f3; --rule: rgba(47,107,79,.07);
+    --ink: #1b2a41; --ink-2: #4a5566; --muted: #7d8590; --border: #d9d6c9;
+    --green: #2f6b4f; --gold: #b8893b;
+    /* chart colours (validated for colour-blind separation) */
+    --mo: #b8893b;   /* Missouri */
+    --oh: #2a7d55;   /* Ohio */
+    --up: #2a7d55;   /* year-over-year gain */
+    --down: #b5512f; /* year-over-year fall */
+    --serif: "Newsreader", Georgia, serif;
+    --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; scroll-behavior: smooth; }
+  body { margin: 0; font-family: var(--serif); color: var(--ink); background-color: var(--paper);
+    background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 31px, var(--rule) 31px, var(--rule) 32px); }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+  ::selection { background: rgba(184,137,59,.3); }
+
+  .topbar { position: sticky; top: 0; z-index: 20; display: flex; justify-content: space-between; align-items: center; padding: .8rem 1.5rem; background: rgba(243,241,232,.9); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); font: .74rem var(--mono); letter-spacing: .06em; }
+  .topbar a { text-decoration: none; color: var(--ink); }
+  .topbar a:hover { color: var(--green); }
+  .progress { position: absolute; left: 0; bottom: -1px; height: 2px; background: var(--green); width: 0; }
+
+  article { max-width: 680px; margin: 0 auto; padding: 4rem 1.5rem 3rem; }
+  .kicker { font: .74rem var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .kicker b { color: var(--green); font-weight: 500; }
+  h1 { font-weight: 300; font-size: clamp(2.2rem, 6vw, 3.3rem); line-height: 1.08; letter-spacing: -.01em; margin: .9rem 0 1rem; }
+  .dek { font-size: 1.3rem; font-style: italic; color: var(--ink-2); line-height: 1.5; margin: 0 0 1.6rem; }
+  .byline { display: flex; flex-wrap: wrap; gap: .4rem 1rem; font: .74rem var(--mono); color: var(--muted); letter-spacing: .05em; text-transform: uppercase; padding: .9rem 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--border); margin-bottom: 2.4rem; }
+
+  .body p { font-size: 1.16rem; line-height: 1.8; margin: 0 0 1.4rem; }
+  .body > p:first-of-type::first-letter { float: left; font-size: 3.6rem; line-height: .9; padding: .35rem .5rem 0 0; color: var(--green); font-weight: 400; }
+  .body h2 { font-weight: 400; font-size: 1.55rem; line-height: 1.25; margin: 3rem 0 1rem; }
+  .body h2 .n { display: block; font: 500 .72rem var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin-bottom: .4rem; }
+
+  .pull { margin: 2.2rem 0; border-left: 2px solid var(--gold); padding-left: 1.2rem; font-size: 1.4rem; font-style: italic; line-height: 1.45; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--ink); background: var(--paper-hi); margin: 2rem 0 2.2rem; }
+  .stat { padding: 1rem 1.1rem; }
+  .stat + .stat { border-left: 1px solid var(--border); }
+  .stat .v { font-size: 2rem; font-weight: 300; line-height: 1.1; }
+  .stat .k { font: .68rem var(--mono); color: var(--muted); letter-spacing: .06em; text-transform: uppercase; margin-top: .35rem; line-height: 1.4; }
+  .end { text-align: center; color: var(--gold); letter-spacing: .6em; margin: 3rem 0 1rem; }
+  .back { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; font: .76rem var(--mono); letter-spacing: .05em; border-top: 1px solid var(--ink); padding-top: 1.2rem; }
+  .back a { text-decoration: none; }
+  .back a:hover { color: var(--green); }
+  footer { text-align: center; padding: 2.5rem 1.5rem; font: .72rem var(--mono); color: var(--muted); letter-spacing: .05em; }
+  @media (max-width: 640px) {
+    article { padding-top: 2.5rem; }
+    .body p { font-size: 1.08rem; }
+    .stats { grid-template-columns: 1fr; }
+    .stat + .stat { border-left: 0; border-top: 1px solid var(--border); }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <a href="../../">← WESLEY'S LEDGER</a>
+  <a href="../../#writing">ALL WRITING</a>
+  <div class="progress" id="progress"></div>
+</div>
+
+<article>
+  <p class="kicker"><b>Field Spotlight</b> · exploring a business discipline</p>
+  <h1>Why Accounting Matters More in the Age of AI</h1>
+  <p class="dek">Accounting is the system that tells a company whether it is alive and healthy. As businesses hand their books to AI, trained judgement becomes more valuable, not less.</p>
+  <div class="byline"><span>by Wesley Ng Yu De</span><span>·</span><span>2026</span><span>·</span><span>4 min read</span></div>
+
+  <div class="body">
+    <p>Ask most people what keeps a company running and they will name either the product or the strategy of the brand. Very few will say the books. Accounting has a reputation as a back-office function, one that is necessary but not pivotal to the happenings of the real business.</p>
+
+    <p>Contrary to this reputation, I believe that accounting is more than just an administrative task. It is the system that tells a company whether it is alive and healthy or not, and every other decision depends on it. As businesses hand more of their bookkeeping to AI, people are forgetting the importance of accounting. Many are willing to put immense faith in a machine to maintain their books without a trained accountant checking the work. To me, that's like trusting the autopilot to land a plane with nobody in the cockpit. I wouldn't feel very safe in that plane.</p>
+
+    <h2><span class="n">Part 1</span>Why accounting is critical</h2>
+
+    <p>Every major business decision rests on numbers. Banks lend against financial statements, investors value companies from them, and managers use them for major decisions. If the numbers are wrong, every consideration built on top of them is wrong too.</p>
+
+    <p>In many cases, the lack of basic accounting creates a breeding ground for fraud, and it has brought down numerous major companies in recent years. A prominent example in the United States was FTX, the cryptocurrency exchange that collapsed in November 2022. FTX had no accounting department and no cash management system, so even basic questions like where its cash was held went unanswered. The firm had no accountants and managed a multibillion-dollar business using QuickBooks, software designed for small businesses. It failed because nobody was keeping trustworthy books.</p>
+
+    <p>Yet fewer people want to do this work, and this is alarming. In the US, new CPA candidates peaked at 49,597 in 2016 and fell into the low 30,000s by the early 2020s, with first-time candidates dropping by 33% between 2016 and 2021. The CPA Journal links this to a growing perception among younger audiences that accounting is boring. On the bright side, enrolments have recently rebounded, rising around 12% year on year in 2024–25. Although that is encouraging, a pipeline that took a decade to drain will not refill overnight.</p>
+
+    <div class="stats" aria-label="US CPA pipeline">
+      <div class="stat"><div class="v">49,597</div><div class="k">new CPA candidates at the 2016 peak</div></div>
+      <div class="stat"><div class="v">−33%</div><div class="k">first-time candidates, 2016 to 2021</div></div>
+      <div class="stat"><div class="v">+12%</div><div class="k">enrolment rebound, 2024–25</div></div>
+    </div>
+
+    <h2><span class="n">Part 2</span>Trusting AI to keep the books</h2>
+
+    <p>With fewer accountants available, it is tempting to leave the bookkeeping to AI software. Although AI is useful for repetitive work like sorting transactions, the problem arises when it is treated as a replacement for professionals and lacks oversight.</p>
+
+    <p>This is already a prevalent problem today. A 2026 UK survey by Accountancy Age reported that 93% of accountants now spend a significant part of each month fixing mistakes caused by AI. Payroll and business tax errors were the most common at 34%, leading to overpaid tax, missed capital allowances and HMRC penalties. AI errors are also harder to spot than human ones: an AI tool that learns a wrong rule repeats it across every similar transaction, and the error can build up for months before anyone notices.</p>
+
+    <p class="pull">AI is not here to replace accountants, but to transform their role — from merely entering numbers to verifying them.</p>
+
+    <p>I believe that AI is not here to replace the job of accountants, but to transform the roles and responsibilities of an accountant, from merely entering numbers to verifying them. AI is making trained judgement more valuable.</p>
+
+    <h2><span class="n">Part 3</span>Where I fit in</h2>
+
+    <p>I have already taken a first step into the field, holding an ACCA qualification at RQF Level 4, roughly equivalent to the first year of accounting study in the UK, and accounting remains a genuine career option for me.</p>
+
+    <p>Regardless of whether I end up in accountancy or not, I hope to share the continued importance of accounting.</p>
+  </div>
+
+  <div class="end">· · ·</div>
+
+  <div class="back">
+    <a href="../../#writing">← BACK TO WRITING</a>
+    <a href="../../#about">ABOUT ME →</a>
+  </div>
+</article>
+
+<footer>© <span id="yr">2026</span> WESLEY NG YU DE</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var prog = document.getElementById('progress');
+  addEventListener('scroll', function () {
+    var h = document.documentElement.scrollHeight - innerHeight;
+    prog.style.width = (h > 0 ? (scrollY / h) * 100 : 0) + '%';
+  }, { passive: true });
+</script>
+</body>
+</html>
