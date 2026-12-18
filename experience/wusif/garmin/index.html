@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Garmin (NYSE: GRMN) — Buy Pitch — wesley's ledger</title>
+<meta name="description" content="A buy case on Garmin&#x27;s marine business: aftermarket electronics that grow even when boat sales fall, a LiveScope ecosystem that locks customers in, and a large, tech-hungry base of anglers. Valued with a DCF and trading comps." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231b2a41'/><text x='50' y='70' font-size='60' text-anchor='middle' font-family='Georgia,serif' fill='%23f3f1e8'>w</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --paper: #f3f1e8; --paper-hi: #f9f8f3; --rule: rgba(47,107,79,.07);
+    --ink: #1b2a41; --ink-2: #4a5566; --muted: #7d8590; --border: #d9d6c9;
+    --green: #2f6b4f; --gold: #b8893b;
+    --serif: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  body { margin: 0; font-family: var(--serif); color: var(--ink); background-color: var(--paper);
+    background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 31px, var(--rule) 31px, var(--rule) 32px); }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+  ::selection { background: rgba(184,137,59,.3); }
+
+  .topbar { position: sticky; top: 0; z-index: 20; display: flex; justify-content: space-between; align-items: center; padding: .8rem 1.5rem; background: rgba(243,241,232,.9); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); font: .74rem var(--mono); letter-spacing: .06em; }
+  .topbar a { text-decoration: none; }
+  .topbar a:hover { color: var(--green); }
+
+  main { max-width: 760px; margin: 0 auto; padding: 4rem 1.5rem 3rem; }
+  .kicker { font: .74rem var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .kicker b { color: var(--green); font-weight: 500; }
+  h1 { font-weight: 300; font-size: clamp(2.2rem, 6vw, 3.2rem); line-height: 1.08; letter-spacing: -.01em; margin: .8rem 0 .3rem; }
+  .short { font-style: italic; color: var(--muted); font-size: 1.1rem; margin: 0 0 1.2rem; }
+  .desc { font-size: 1.2rem; line-height: 1.7; color: var(--ink-2); margin: 0 0 2rem; }
+
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--ink); background: var(--paper-hi); margin-bottom: 3.5rem; }
+  .fact { padding: .9rem 1.1rem; }
+  .fact + .fact { border-left: 1px solid var(--border); }
+  .fact .k { font: .66rem var(--mono); color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+  .fact .v { font-size: 1.15rem; margin-top: .15rem; }
+
+  .sec-head { display: flex; justify-content: space-between; align-items: flex-end; padding-bottom: .8rem; border-bottom: 1px solid var(--ink); margin-bottom: .5rem; }
+  .eyebrow { font: .72rem var(--mono); color: var(--muted); letter-spacing: .1em; text-transform: uppercase; margin: 0 0 .35rem; }
+  .sec-head h2 { font-weight: 300; font-size: 1.7rem; margin: 0; }
+
+  /* role write-up (optional) */
+  .role-text p { font-size: 1.1rem; line-height: 1.8; margin: 1.2rem 0; }
+
+  /* work entries */
+  .entry { display: block; text-decoration: none; padding: 1.6rem 0; border-bottom: 1px solid var(--border); }
+  .entry .meta { font: .7rem var(--mono); color: var(--muted); letter-spacing: .06em; text-transform: uppercase; display: flex; gap: .6rem; margin-bottom: .45rem; }
+  .entry .meta .kind { color: var(--green); }
+  .entry h3 { font-weight: 400; font-size: 1.45rem; margin: 0 0 .45rem; transition: color .2s; }
+  .entry:hover h3 { color: var(--green); }
+  .entry .sum { color: var(--muted); margin: 0; font-size: 1rem; }
+  .entry .go { display: inline-block; margin-top: .6rem; font: .72rem var(--mono); color: var(--muted); letter-spacing: .05em; transition: color .2s; }
+  .entry:hover .go { color: var(--green); }
+
+  .empty { margin-top: 1.5rem; border: 1px dashed var(--border); background: var(--paper-hi); padding: 2rem 1.5rem; text-align: center; }
+  .empty .mono-label { font: 500 .7rem var(--mono); letter-spacing: .12em; color: var(--gold); margin: 0 0 .4rem; }
+  .empty p { margin: 0; color: var(--muted); font-style: italic; }
+
+  .back { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; font: .74rem var(--mono); letter-spacing: .05em; border-top: 1px solid var(--ink); padding-top: 1.2rem; margin-top: 4rem; }
+  .back a { text-decoration: none; }
+  .back a:hover { color: var(--green); }
+  footer { text-align: center; padding: 2.5rem 1.5rem; font: .72rem var(--mono); color: var(--muted); letter-spacing: .05em; }
+
+  @media (max-width: 640px) {
+    main { padding-top: 2.5rem; }
+    .facts { grid-template-columns: 1fr; }
+    .fact + .fact { border-left: 0; border-top: 1px solid var(--border); }
+  }
+
+  main > .desc { margin-top: 1.2rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin: 0 0 3rem; }
+  .btn { font: .74rem var(--mono); letter-spacing: .06em; text-decoration: none; border: 1px solid var(--ink); padding: .6rem 1rem; background: var(--paper-hi); transition: background .2s, color .2s; }
+  .btn:hover { background: var(--ink); color: var(--paper); }
+  .role { font-size: 1.1rem; line-height: 1.7; margin: -1rem 0 2rem; }
+  .role b { font-weight: 500; color: var(--green); }
+  .deck-wrap { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem 3rem; }
+  .slide { margin: 0 0 2.2rem; }
+  .slide a { display: block; border: 1px solid var(--border); background: #fff; box-shadow: 0 6px 24px rgba(27,42,65,.08); }
+  .slide img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+  .slide figcaption { font: .68rem var(--mono); color: var(--muted); letter-spacing: .08em; margin-top: .5rem; display: flex; justify-content: space-between; }
+  .facts.four { grid-template-columns: repeat(4, 1fr); margin-bottom: 1.6rem; }
+  @media (max-width: 640px) { .facts.four { grid-template-columns: 1fr 1fr; } .facts.four .fact:nth-child(3) { border-left: 0; } .facts.four .fact:nth-child(n+3) { border-top: 1px solid var(--border); } }
+  .back-wrap { max-width: 760px; margin: 0 auto; padding: 0 1.5rem; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <a href="../">← WUSIF</a>
+  <a href="../../../#work">ALL EXPERIENCE</a>
+</div>
+
+<main>
+  <p class="kicker"><b>stock pitch</b> · Dec 2026 · WUSIF</p>
+  <h1>Garmin (NYSE: GRMN) — Buy Pitch</h1>
+  <p class="desc">A buy case on Garmin&#x27;s marine business: aftermarket electronics that grow even when boat sales fall, a LiveScope ecosystem that locks customers in, and a large, tech-hungry base of anglers. Valued with a DCF and trading comps.</p>
+  <p class="role"><b>My part:</b> I built the WACC and the comparable-companies analysis.</p>
+
+  <div class="facts four">
+    <div class="fact"><div class="k">call</div><div class="v">Buy</div></div>
+    <div class="fact"><div class="k">price at pitch</div><div class="v">$290.02</div></div>
+    <div class="fact"><div class="k">price target</div><div class="v">$305</div></div>
+    <div class="fact"><div class="k">upside</div><div class="v">5.2%</div></div>
+  </div>
+
+  <div class="actions">
+    <a class="btn" href="Garmin_GRMN_Pitch.pdf" download>DOWNLOAD PDF ↓</a>
+    <a class="btn" href="Garmin_GRMN_Pitch.pdf" target="_blank" rel="noopener">OPEN PDF ↗</a>
+  </div>
+</main>
+
+<div class="deck-wrap">
+    <figure class="slide" id="slide-1"><a href="slides/s-01.jpg" target="_blank" rel="noopener"><img src="slides/s-01.jpg" alt="Garmin pitch, slide 1 of 18" width="1920" height="1080" decoding="async" /></a><figcaption><span>SLIDE 01 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+    <figure class="slide" id="slide-2"><a href="slides/s-02.jpg" target="_blank" rel="noopener"><img src="slides/s-02.jpg" alt="Garmin pitch, slide 2 of 18" width="1920" height="1080" decoding="async" /></a><figcaption><span>SLIDE 02 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+    <figure class="slide" id="slide-3"><a href="slides/s-03.jpg" target="_blank" rel="noopener"><img src="slides/s-03.jpg" alt="Garmin pitch, slide 3 of 18" width="1920" height="1080" loading="lazy" decoding="async" /></a><figcaption><span>SLIDE 03 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+    <figure class="slide" id="slide-4"><a href="slides/s-04.jpg" target="_blank" rel="noopener"><img src="slides/s-04.jpg" alt="Garmin pitch, slide 4 of 18" width="1920" height="1080" loading="lazy" decoding="async" /></a><figcaption><span>SLIDE 04 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+    <figure class="slide" id="slide-5"><a href="slides/s-05.jpg" target="_blank" rel="noopener"><img src="slides/s-05.jpg" alt="Garmin pitch, slide 5 of 18" width="1920" height="1080" loading="lazy" decoding="async" /></a><figcaption><span>SLIDE 05 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+    <figure class="slide" id="slide-6"><a href="slides/s-06.jpg" target="_blank" rel="noopener"><img src="slides/s-06.jpg" alt="Garmin pitch, slide 6 of 18" width="1920" height="1080" loading="lazy" decoding="async" /></a><figcaption><span>SLIDE 06 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+    <figure class="slide" id="slide-7"><a href="slides/s-07.jpg" target="_blank" rel="noopener"><img src="slides/s-07.jpg" alt="Garmin pitch, slide 7 of 18" width="1920" height="1080" loading="lazy" decoding="async" /></a><figcaption><span>SLIDE 07 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+    <figure class="slide" id="slide-8"><a href="slides/s-08.jpg" target="_blank" rel="noopener"><img src="slides/s-08.jpg" alt="Garmin pitch, slide 8 of 18" width="1920" height="1080" loading="lazy" decoding="async" /></a><figcaption><span>SLIDE 08 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+    <figure class="slide" id="slide-9"><a href="slides/s-09.jpg" target="_blank" rel="noopener"><img src="slides/s-09.jpg" alt="Garmin pitch, slide 9 of 18" width="1920" height="1080" loading="lazy" decoding="async" /></a><figcaption><span>SLIDE 09 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+    <figure class="slide" id="slide-10"><a href="slides/s-10.jpg" target="_blank" rel="noopener"><img src="slides/s-10.jpg" alt="Garmin pitch, slide 10 of 18" width="1920" height="1080" loading="lazy" decoding="async" /></a><figcaption><span>SLIDE 10 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+    <figure class="slide" id="slide-11"><a href="slides/s-11.jpg" target="_blank" rel="noopener"><img src="slides/s-11.jpg" alt="Garmin pitch, slide 11 of 18" width="1920" height="1080" loading="lazy" decoding="async" /></a><figcaption><span>SLIDE 11 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+    <figure class="slide" id="slide-12"><a href="slides/s-12.jpg" target="_blank" rel="noopener"><img src="slides/s-12.jpg" alt="Garmin pitch, slide 12 of 18" width="1920" height="1080" loading="lazy" decoding="async" /></a><figcaption><span>SLIDE 12 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+    <figure class="slide" id="slide-13"><a href="slides/s-13.jpg" target="_blank" rel="noopener"><img src="slides/s-13.jpg" alt="Garmin pitch, slide 13 of 18" width="1920" height="1080" loading="lazy" decoding="async" /></a><figcaption><span>SLIDE 13 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+    <figure class="slide" id="slide-14"><a href="slides/s-14.jpg" target="_blank" rel="noopener"><img src="slides/s-14.jpg" alt="Garmin pitch, slide 14 of 18" width="1920" height="1080" loading="lazy" decoding="async" /></a><figcaption><span>SLIDE 14 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+    <figure class="slide" id="slide-15"><a href="slides/s-15.jpg" target="_blank" rel="noopener"><img src="slides/s-15.jpg" alt="Garmin pitch, slide 15 of 18" width="1920" height="1080" loading="lazy" decoding="async" /></a><figcaption><span>SLIDE 15 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+    <figure class="slide" id="slide-16"><a href="slides/s-16.jpg" target="_blank" rel="noopener"><img src="slides/s-16.jpg" alt="Garmin pitch, slide 16 of 18" width="1920" height="1080" loading="lazy" decoding="async" /></a><figcaption><span>SLIDE 16 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+    <figure class="slide" id="slide-17"><a href="slides/s-17.jpg" target="_blank" rel="noopener"><img src="slides/s-17.jpg" alt="Garmin pitch, slide 17 of 18" width="1920" height="1080" loading="lazy" decoding="async" /></a><figcaption><span>SLIDE 17 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+    <figure class="slide" id="slide-18"><a href="slides/s-18.jpg" target="_blank" rel="noopener"><img src="slides/s-18.jpg" alt="Garmin pitch, slide 18 of 18" width="1920" height="1080" loading="lazy" decoding="async" /></a><figcaption><span>SLIDE 18 / 18</span><span>OPEN FULL SIZE ↗</span></figcaption></figure>
+</div>
+
+<div class="back-wrap">
+  <div class="back">
+    <a href="../">← BACK TO WUSIF</a>
+    <a href="../../../#contact">GET IN TOUCH →</a>
+  </div>
+</div>
+
+<footer>© <span id="yr">2026</span> WESLEY NG YU DE</footer>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>

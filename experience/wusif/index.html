@@ -8,13 +8,13 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231b2a41'/><text x='50' y='70' font-size='60' text-anchor='middle' font-family='Georgia,serif' fill='%23f3f1e8'>w</text></svg>" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <style>
   :root {
     --paper: #f3f1e8; --paper-hi: #f9f8f3; --rule: rgba(47,107,79,.07);
     --ink: #1b2a41; --ink-2: #4a5566; --muted: #7d8590; --border: #d9d6c9;
     --green: #2f6b4f; --gold: #b8893b;
-    --serif: "Newsreader", Georgia, serif;
+    --serif: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
     --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
   }
   *, *::before, *::after { box-sizing: border-box; }
@@ -73,6 +73,10 @@
     .facts { grid-template-columns: 1fr; }
     .fact + .fact { border-left: 0; border-top: 1px solid var(--border); }
   }
+
+  .entry.has-thumb { display: grid; grid-template-columns: 220px 1fr; gap: 1.4rem; align-items: start; }
+  .entry .thumb { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--border); background: #fff; box-shadow: 0 4px 16px rgba(27,42,65,.07); }
+  @media (max-width: 640px) { .entry.has-thumb { grid-template-columns: 1fr; gap: .9rem; } }
 </style>
 </head>
 <body>
@@ -112,10 +116,24 @@
         <span class="go">VIEW →</span>
       </a>
     -->
-      <div class="empty">
-        <p class="mono-label">WRITE-UPS COMING SOON</p>
-        <p>Details of my work here will be added shortly.</p>
+    <a class="entry has-thumb" href="garmin/">
+      <img class="thumb" src="garmin/slides/s-01.jpg" alt="" width="1920" height="1080" loading="lazy" />
+      <div>
+        <div class="meta"><span class="kind">stock pitch</span><span>·</span><span>Dec 2026</span><span>·</span><span>Buy · 5.2% upside</span></div>
+        <h3>Garmin (NYSE: GRMN) — Buy Pitch</h3>
+        <p class="sum">A buy case on Garmin&#x27;s marine business: aftermarket electronics that grow even when boat sales fall, a LiveScope ecosystem that locks customers in, and a large, tech-hungry base of anglers. Valued with a DCF and trading comps.</p>
+        <span class="go">VIEW DECK →</span>
       </div>
+    </a>
+    <a class="entry has-thumb" href="enersys/">
+      <img class="thumb" src="enersys/slides/s-01.jpg" alt="" width="1920" height="1080" loading="lazy" />
+      <div>
+        <div class="meta"><span class="kind">stock pitch</span><span>·</span><span>Oct 2026</span><span>·</span><span>Buy · 21.4% upside</span></div>
+        <h3>EnerSys (NYSE: ENS) — Long Pitch</h3>
+        <p class="sum">A buy case on EnerSys built on three theses: its data-center battery edge isn&#x27;t priced in, its industrial (forklift and truck) orders have bottomed, and the US military&#x27;s shift to domestic, electric power.</p>
+        <span class="go">VIEW DECK →</span>
+      </div>
+    </a>
   </section>
 
   <div class="back">

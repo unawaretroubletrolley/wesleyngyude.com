@@ -11,7 +11,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231b2a41'/><text x='50' y='70' font-size='60' text-anchor='middle' font-family='Georgia,serif' fill='%23f3f1e8'>w</text></svg>" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <style>
   /* ============ edit colours here ============ */
   :root {
@@ -24,7 +24,7 @@
     --green: #2f6b4f;        /* ledger green — main accent */
     --gold: #b8893b;         /* brass highlights */
     --red: #a51417;          /* WashU red, used sparingly */
-    --serif: "Newsreader", Georgia, serif;
+    --serif: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
     --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
     --narrow: 720px;
     --wide: 1080px;
@@ -144,14 +144,6 @@
   /* about */
   .about > p { font-size: 1.15rem; line-height: 1.8; margin-bottom: 1.2rem; }
   .about p .hl { color: var(--green); font-style: italic; }
-  .stats { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--ink); margin-top: 2rem; background: var(--paper-hi); }
-  .stat { padding: 1rem 1.1rem; }
-  .stat + .stat { border-left: 1px solid var(--border); }
-  .stat .k { font: .68rem var(--mono); color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
-  .stat .v { font-size: 1.35rem; margin-top: .15rem; }
-  .stat .v small { font-size: .8rem; color: var(--muted); }
-  .strengths { display: flex; flex-wrap: wrap; gap: .4rem; margin: .2rem 0 1.6rem; }
-  .strengths span { font: .72rem var(--mono); letter-spacing: .05em; border: 1px solid var(--green); color: var(--green); border-radius: 2px; padding: .2rem .55rem; }
   .about .funfact { font-size: 1.05rem; color: var(--muted); font-style: italic; border-left: 2px solid var(--gold); padding-left: 1rem; }
 
   /* filter chips */
@@ -235,9 +227,6 @@
     .nav-menu a + a { border-left: 0; border-top: 1px solid var(--border); }
     section.block { padding: 4.5rem 1.25rem; }
     .grid { grid-template-columns: 1fr; }
-    .stats { grid-template-columns: 1fr 1fr; }
-    .stat:nth-child(3) { border-left: 0; }
-    .stat:nth-child(n+3) { border-top: 1px solid var(--border); }
     .holdings td.cls { display: none; }
     .holdings th.cls { display: none; }
   }
@@ -309,21 +298,13 @@
   <section class="block" id="about">
     <div class="narrow about reveal">
       <div class="sec-head" style="margin-bottom:1.6rem">
-        <div><p class="eyebrow"><b>01</b>about</p><h2>hi, i'm wesley</h2></div>
+        <div><p class="eyebrow"><b>01</b>about</p><h2>Hi, I'm Wesley!</h2></div>
       </div>
-      <p>i'm from Singapore and a freshman at the <span class="hl">Olin Business School at Washington University in St. Louis</span>, currently interested in a double major in Finance and Financial Engineering.</p>
-      <p>what drives me is to constantly get better. whether it's a skill or an activity, i'm always looking for the next thing to learn and the next bar to clear.</p>
-      <div class="strengths" aria-label="CliftonStrengths top 5"><span>ACHIEVER</span><span>COMPETITION</span><span>ARRANGER</span><span>POSITIVITY</span><span>EMPATHY</span></div>
-      <p>my CliftonStrengths reflect that mindset. as an <span class="hl">Achiever</span>, i'm at my best when i'm making progress, and <span class="hl">Competition</span> pushes me to measure that progress against the best — that drive carried me to first runner-up in the FedEx JA International Trade Challenge, against 60 finalists from 14 countries. <span class="hl">Arranger</span> helps me handle complexity, which let me move between HR restructuring and e-commerce work during my internship at Reckitt.</p>
-      <p><span class="hl">Positivity</span> and <span class="hl">Empathy</span> shape how i show up for others. i founded Cake From The Hearts, a non-profit that has delivered birthday celebrations to over 120 low-income children across Singapore and Japan.</p>
-      <p>at WashU, i'm involved in Consult Your Community, the WashU Student Investment Fund, the WashU Journal of Economics, and Eta Omega Chi. outside of class, i love playing poker, hitting the gym, and throwing baseballs.</p>
-      <p class="funfact">fun fact: i got so into the ukulele because i wanted to be just like Israel Kamakawiwoʻole.</p>
-      <div class="stats">
-        <div class="stat"><div class="k">school</div><div class="v">WashU Olin <small>'30</small></div></div>
-        <div class="stat"><div class="k">focus</div><div class="v">RX · LevFin</div></div>
-        <div class="stat"><div class="k">based in</div><div class="v">St. Louis</div></div>
-        <div class="stat"><div class="k">from</div><div class="v">Singapore</div></div>
-      </div>
+      <p>I'm from Singapore and I'm enrolled at the <span class="hl">Olin Business School at Washington University in St. Louis</span>. I'm currently interested in pursuing a double major in Finance and Financial Engineering.</p>
+      <p>What drives me in life is to constantly get better. Whether it's a skill or an activity, I'm always looking for the next thing to learn and the next bar to clear. As an Achiever, I'm at my best when I'm making progress, and my competitive streak pushes me to measure that progress against the best. That drive carried me to first runner-up in the FedEx JA International Trade Challenge, competing against 60 finalists from 14 countries. My adaptability also helps me handle complexity, allowing me to move seamlessly between HR restructuring and e-commerce work during my internship at Reckitt.</p>
+      <p>On top of that, I'm positive and empathetic, and this shapes how I show up for others. I founded Cake From The Hearts, a non-profit that has delivered birthday celebrations to over 120 low-income children across Singapore and Japan.</p>
+      <p>At WashU, I'm involved in Consult Your Community, the WashU Student Investment Fund, the WashU Journal of Economics, and Eta Omega Chi. Outside of class, I love playing poker, hitting the gym, and throwing baseballs.</p>
+      <p class="funfact">Fun fact: I got so into the ukulele because I wanted to be just like Israel Kamakawiwoʻole.</p>
     </div>
   </section>
 
@@ -543,3 +524,5 @@
 </script>
 </body>
 </html>
+
+successfully downloaded text file (SHA: 711a9ad2fd1c31f53b4fb8026a7c9557b6d24c70)

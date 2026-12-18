@@ -8,13 +8,13 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231b2a41'/><text x='50' y='70' font-size='60' text-anchor='middle' font-family='Georgia,serif' fill='%23f3f1e8'>w</text></svg>" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <style>
   :root {
     --paper: #f3f1e8; --paper-hi: #f9f8f3; --rule: rgba(47,107,79,.07);
     --ink: #1b2a41; --ink-2: #4a5566; --muted: #7d8590; --border: #d9d6c9;
     --green: #2f6b4f; --gold: #b8893b;
-    --serif: "Newsreader", Georgia, serif;
+    --serif: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
     --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
   }
   *, *::before, *::after { box-sizing: border-box; }
@@ -73,6 +73,10 @@
     .facts { grid-template-columns: 1fr; }
     .fact + .fact { border-left: 0; border-top: 1px solid var(--border); }
   }
+
+  .entry.has-thumb { display: grid; grid-template-columns: 220px 1fr; gap: 1.4rem; align-items: start; }
+  .entry .thumb { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--border); background: #fff; box-shadow: 0 4px 16px rgba(27,42,65,.07); }
+  @media (max-width: 640px) { .entry.has-thumb { grid-template-columns: 1fr; gap: .9rem; } }
 </style>
 </head>
 <body>
@@ -112,10 +116,15 @@
         <span class="go">VIEW →</span>
       </a>
     -->
-      <div class="empty">
-        <p class="mono-label">WRITE-UPS COMING SOON</p>
-        <p>Details of my work here will be added shortly.</p>
+    <a class="entry has-thumb" href="bear-cuts/">
+      <img class="thumb" src="bear-cuts/slides/s-01.jpg" alt="" width="1920" height="1080" loading="lazy" />
+      <div>
+        <div class="meta"><span class="kind">client project</span><span>·</span><span>Fall 2026</span><span>·</span><span>Bear Cuts</span></div>
+        <h3>Bear Cuts — Retention, Profitability &amp; Marketing</h3>
+        <p class="sum">A six-person CYC engagement for Bear Cuts, WashU&#x27;s student-run salon, covering why clients don&#x27;t come back, whether its shifts and staffing pay for themselves, and how to market it on Instagram and through referrals and package plans.</p>
+        <span class="go">VIEW PROJECT →</span>
       </div>
+    </a>
   </section>
 
   <div class="back">
