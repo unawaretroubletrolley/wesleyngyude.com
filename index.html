@@ -230,6 +230,25 @@
     .holdings td.cls { display: none; }
     .holdings th.cls { display: none; }
   }
+
+  /* ===== experience hover preview ===== */
+  .card.org { position: relative; }
+  .peek { position: absolute; left: -1px; right: -1px; top: calc(100% - 1px); z-index: 6; background: var(--paper-hi); border: 1px solid var(--ink); border-top-style: dashed; box-shadow: 0 18px 32px rgba(27,42,65,.16); padding: .75rem 0 .7rem; overflow: hidden; pointer-events: none; opacity: 0; transform: translateY(-8px); clip-path: inset(0 0 100% 0); transition: opacity .25s ease, transform .3s ease, clip-path .35s ease; }
+  .peek .lbl { display: flex; justify-content: space-between; font: .62rem var(--mono); letter-spacing: .1em; color: var(--muted); text-transform: uppercase; padding: 0 1rem .55rem; }
+  .peek .lbl b { color: var(--green); font-weight: 500; }
+  .peek .rail { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); }
+  .peek .track { display: flex; width: max-content; animation: peek-scroll 26s linear infinite; animation-play-state: paused; }
+  .peek .track > * { margin-right: .6rem; flex: none; }
+  .peek img { display: block; width: 168px; height: 94.5px; object-fit: cover; border: 1px solid var(--border); background: #fff; }
+  .peek .chip { font: .7rem var(--mono); letter-spacing: .06em; white-space: nowrap; border: 1px solid var(--border); background: var(--paper); padding: .55rem .8rem; color: var(--ink); }
+  .peek .chip b { color: var(--green); font-weight: 500; }
+  @keyframes peek-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @media (hover: hover) and (pointer: fine) {
+    .js .card.org.reveal.in:hover, .js .card.org.reveal.in:focus-visible { transform: translateY(-4px) scale(1.035); z-index: 5; box-shadow: 0 16px 34px rgba(27,42,65,.14); }
+    .card.org:hover .peek, .card.org:focus-visible .peek { opacity: 1; transform: none; clip-path: inset(0 0 0 0); }
+    .card.org:hover .peek .track, .card.org:focus-visible .peek .track { animation-play-state: running; }
+  }
+  @media (hover: none), (pointer: coarse) { .peek { display: none; } }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -327,6 +346,8 @@
             <p class="desc">WashU's student-run investment fund, where sector teams research, pitch and manage stocks for the fund's portfolio.</p>
             <div class="foot"><span class="when">AUG 2026 – PRESENT</span><span class="view">VIEW WORK →</span></div>
           </div>
+        
+          <div class="peek" aria-hidden="true"><div class="lbl"><b>2 stock pitches</b><span>garmin · enersys</span></div><div class="rail"><div class="track"><img src="experience/wusif/thumbs/garmin-01.jpg" alt="" loading="lazy" width="168" height="95"><img src="experience/wusif/thumbs/garmin-07.jpg" alt="" loading="lazy" width="168" height="95"><img src="experience/wusif/thumbs/garmin-12.jpg" alt="" loading="lazy" width="168" height="95"><img src="experience/wusif/thumbs/garmin-17.jpg" alt="" loading="lazy" width="168" height="95"><img src="experience/wusif/thumbs/enersys-01.jpg" alt="" loading="lazy" width="168" height="95"><img src="experience/wusif/thumbs/enersys-08.jpg" alt="" loading="lazy" width="168" height="95"><img src="experience/wusif/thumbs/enersys-10.jpg" alt="" loading="lazy" width="168" height="95"><img src="experience/wusif/thumbs/enersys-14.jpg" alt="" loading="lazy" width="168" height="95"><img aria-hidden="true" src="experience/wusif/thumbs/garmin-01.jpg" alt="" loading="lazy" width="168" height="95"><img aria-hidden="true" src="experience/wusif/thumbs/garmin-07.jpg" alt="" loading="lazy" width="168" height="95"><img aria-hidden="true" src="experience/wusif/thumbs/garmin-12.jpg" alt="" loading="lazy" width="168" height="95"><img aria-hidden="true" src="experience/wusif/thumbs/garmin-17.jpg" alt="" loading="lazy" width="168" height="95"><img aria-hidden="true" src="experience/wusif/thumbs/enersys-01.jpg" alt="" loading="lazy" width="168" height="95"><img aria-hidden="true" src="experience/wusif/thumbs/enersys-08.jpg" alt="" loading="lazy" width="168" height="95"><img aria-hidden="true" src="experience/wusif/thumbs/enersys-10.jpg" alt="" loading="lazy" width="168" height="95"><img aria-hidden="true" src="experience/wusif/thumbs/enersys-14.jpg" alt="" loading="lazy" width="168" height="95"></div></div></div>
         </a>
 
         <a class="card org reveal" href="experience/consult-your-community/">
@@ -340,6 +361,8 @@
             <p class="desc">a student-run organisation that provides free consulting to small businesses and non-profits in the St. Louis community.</p>
             <div class="foot"><span class="when">AUG 2026 – PRESENT</span><span class="view">VIEW WORK →</span></div>
           </div>
+        
+          <div class="peek" aria-hidden="true"><div class="lbl"><b>bear cuts · 29 slides</b><span>retention · model · marketing</span></div><div class="rail"><div class="track"><img src="experience/consult-your-community/thumbs/bear-cuts-01.jpg" alt="" loading="lazy" width="168" height="95"><img src="experience/consult-your-community/thumbs/bear-cuts-04.jpg" alt="" loading="lazy" width="168" height="95"><img src="experience/consult-your-community/thumbs/bear-cuts-05.jpg" alt="" loading="lazy" width="168" height="95"><img src="experience/consult-your-community/thumbs/bear-cuts-12.jpg" alt="" loading="lazy" width="168" height="95"><img src="experience/consult-your-community/thumbs/bear-cuts-15.jpg" alt="" loading="lazy" width="168" height="95"><img src="experience/consult-your-community/thumbs/bear-cuts-16.jpg" alt="" loading="lazy" width="168" height="95"><img src="experience/consult-your-community/thumbs/bear-cuts-19.jpg" alt="" loading="lazy" width="168" height="95"><img src="experience/consult-your-community/thumbs/bear-cuts-22.jpg" alt="" loading="lazy" width="168" height="95"><img aria-hidden="true" src="experience/consult-your-community/thumbs/bear-cuts-01.jpg" alt="" loading="lazy" width="168" height="95"><img aria-hidden="true" src="experience/consult-your-community/thumbs/bear-cuts-04.jpg" alt="" loading="lazy" width="168" height="95"><img aria-hidden="true" src="experience/consult-your-community/thumbs/bear-cuts-05.jpg" alt="" loading="lazy" width="168" height="95"><img aria-hidden="true" src="experience/consult-your-community/thumbs/bear-cuts-12.jpg" alt="" loading="lazy" width="168" height="95"><img aria-hidden="true" src="experience/consult-your-community/thumbs/bear-cuts-15.jpg" alt="" loading="lazy" width="168" height="95"><img aria-hidden="true" src="experience/consult-your-community/thumbs/bear-cuts-16.jpg" alt="" loading="lazy" width="168" height="95"><img aria-hidden="true" src="experience/consult-your-community/thumbs/bear-cuts-19.jpg" alt="" loading="lazy" width="168" height="95"><img aria-hidden="true" src="experience/consult-your-community/thumbs/bear-cuts-22.jpg" alt="" loading="lazy" width="168" height="95"></div></div></div>
         </a>
 
         <a class="card org reveal" href="experience/journal-of-economics/">
@@ -353,6 +376,8 @@
             <p class="desc">WashU's undergraduate economics publication, covering policy, markets and economic research.</p>
             <div class="foot"><span class="when">FALL 2026 – PRESENT</span><span class="view">VIEW WORK →</span></div>
           </div>
+        
+          <div class="peek" aria-hidden="true"><div class="lbl"><b>published</b><span>fall 2026</span></div><div class="rail"><div class="track"><span class="chip"><b>ARTICLE</b> Can Missouri bank on sports betting?</span><span class="chip"><b>TOPIC</b> state tax revenue</span><span class="chip"><b>OUTLET</b> WashU Journal of Economics</span><span class="chip"><b>ARTICLE</b> Can Missouri bank on sports betting?</span><span class="chip"><b>TOPIC</b> state tax revenue</span><span class="chip"><b>OUTLET</b> WashU Journal of Economics</span></div></div></div>
         </a>
       </div>
 
@@ -369,6 +394,8 @@
             <p class="desc">a global consumer health and hygiene company behind brands like Dettol, Durex and Finish.</p>
             <div class="foot"><span class="when">JAN – JUL 2026</span><span class="view">VIEW WORK →</span></div>
           </div>
+        
+          <div class="peek" aria-hidden="true"><div class="lbl"><b>highlights</b><span>jan – jul 2026</span></div><div class="rail"><div class="track"><span class="chip"><b>VIDEO</b> Great Place To Work 2026 · 81% score</span><span class="chip"><b>TIKTOK</b> record monthly revenue · Mar &amp; May 2026</span><span class="chip"><b>TIKTOK</b> following +35%</span><span class="chip"><b>HR</b> competency framework for restructuring</span><span class="chip"><b>VIDEO</b> Great Place To Work 2026 · 81% score</span><span class="chip"><b>TIKTOK</b> record monthly revenue · Mar &amp; May 2026</span><span class="chip"><b>TIKTOK</b> following +35%</span><span class="chip"><b>HR</b> competency framework for restructuring</span></div></div></div>
         </a>
 
         <a class="card org reveal" href="experience/cake-from-the-hearts/">
@@ -382,6 +409,8 @@
             <p class="desc">a non-profit delivering birthday celebrations to children from low-income families.</p>
             <div class="foot"><span class="when">NOV 2023 – APR 2025</span><span class="view">VIEW WORK →</span></div>
           </div>
+        
+          <div class="peek" aria-hidden="true"><div class="lbl"><b>impact</b><span>nov 2023 – apr 2025</span></div><div class="rail"><div class="track"><span class="chip"><b>120+</b> children celebrated</span><span class="chip"><b>2</b> countries · Singapore &amp; Japan</span><span class="chip"><b>PARTNERS</b> 3 charities · 3 government bodies · 1 sponsor</span><span class="chip"><b>SPEAKER</b> NVPC City of Good Summit 2025</span><span class="chip"><b>120+</b> children celebrated</span><span class="chip"><b>2</b> countries · Singapore &amp; Japan</span><span class="chip"><b>PARTNERS</b> 3 charities · 3 government bodies · 1 sponsor</span><span class="chip"><b>SPEAKER</b> NVPC City of Good Summit 2025</span></div></div></div>
         </a>
       </div>
     </div>
